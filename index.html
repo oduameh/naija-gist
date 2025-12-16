@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Get the latest Nigerian celebrity news, entertainment gist, and trending stories. NaijaGist brings you all the hot topics!">
+    <meta name="keywords" content="Nigerian celebrity news, Nollywood gist, Naija entertainment, trending news Nigeria, celebrity gossip">
+    
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="NaijaGist - Latest Celebrity News & Entertainment">
+    <meta property="og:description" content="Your #1 source for Nigerian celebrity news, Nollywood updates, and viral stories!">
+    
+    <title>NaijaGist - Nigerian Celebrity News & Entertainment</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3212022468120924"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <a href="/" class="logo">
+                <span class="logo-text">Naija<span class="accent">Gist</span></span>
+            </a>
+            <nav class="nav">
+                <a href="#" class="active">Home</a>
+                <a href="#entertainment">Entertainment</a>
+                <a href="#celebrities">Celebrities</a>
+                <a href="#trending">Trending</a>
+            </nav>
+            <div class="nav-toggle" onclick="toggleNav()">☰</div>
+        </div>
+    </header>
+
+    <!-- Breaking News Ticker -->
+    <div class="news-ticker">
+        <span class="ticker-label">🔥 TRENDING</span>
+        <div class="ticker-content">
+            <span>Davido breaks silence on new album release date</span>
+            <span class="ticker-dot">•</span>
+            <span>Nollywood actress reveals shocking secret about ex</span>
+            <span class="ticker-dot">•</span>
+            <span>BBNaija star lands multi-million Naira deal</span>
+            <span class="ticker-dot">•</span>
+            <span>Wizkid spotted with mystery woman in London</span>
+        </div>
+    </div>
+
+    <main class="main-content">
+        <div class="container">
+            <div class="content-grid">
+                <!-- Main Content -->
+                <div class="main-column">
+                    <!-- Featured Article -->
+                    <article class="featured-article">
+                        <a href="article-davido-album.html">
+                            <div class="featured-image" style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);">
+                                <div class="featured-overlay">
+                                    <span class="category-tag">Breaking</span>
+                                    <h1>Davido Finally Reveals 2024 Album Release Date - Fans Go Wild!</h1>
+                                    <p>The superstar drops major hints about collaborations with international artists...</p>
+                                    <div class="article-meta">
+                                        <span>📅 2 hours ago</span>
+                                        <span>👁️ 15.2K views</span>
+                                        <span>💬 234 comments</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </article>
+
+                    <!-- Ad After Featured -->
+                    <div class="ad-container">
+                        <ins class="adsbygoogle"
+                             style="display:block"
+                             data-ad-client="ca-pub-3212022468120924"
+                             data-ad-slot="9057164066"
+                             data-ad-format="auto"
+                             data-full-width-responsive="true"></ins>
+                        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+                    </div>
+
+                    <!-- Article Grid -->
+                    <section class="articles-section" id="entertainment">
+                        <h2 class="section-title">
+                            <span class="title-icon">🎬</span>
+                            Latest Entertainment News
+                        </h2>
+                        
+                        <div class="articles-grid">
+                            <article class="article-card">
+                                <a href="article-bbnaija.html">
+                                    <div class="article-image" style="background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);">
+                                        <span class="category-tag">BBNaija</span>
+                                    </div>
+                                    <div class="article-content">
+                                        <h3>BBNaija All-Stars Winner Lands ₦50 Million Brand Deal - See What They'll Be Promoting!</h3>
+                                        <p>The reality TV star just signed the biggest endorsement deal in BBNaija history...</p>
+                                        <div class="article-meta">
+                                            <span>5 hours ago</span>
+                                            <span>8.5K views</span>
+                                        </div>
+                                    </div>
+                                </a>
+                            </article>
+
+                            <article class="article-card">
+                                <a href="article-nollywood-secret.html">
+                                    <div class="article-image" style="background: linear-gradient(135deg, #9b59b6 0%, #8e44ad 100%);">
+                                        <span class="category-tag">Nollywood</span>
+                                    </div>
+                                    <div class="article-content">
+                                        <h3>Top Nollywood Actress Exposes Ex-Husband's Dark Secrets - "He Made Me Cry Every Night"</h3>
+                                        <p>In a shocking tell-all interview, the actress reveals what really happened behind closed doors...</p>
+                                        <div class="article-meta">
+                                            <span>8 hours ago</span>
+                                            <span>22.1K views</span>
+                                        </div>
+                                    </div>
+                                </a>
+                            </article>
+
+                            <article class="article-card">
+                                <a href="article-wizkid-london.html">
+                                    <div class="article-image" style="background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%);">
+                                        <span class="category-tag">Music</span>
+                                    </div>
+                                    <div class="article-content">
+                                        <h3>Wizkid Spotted With Mystery Woman in London - Is This His New Girlfriend?</h3>
+                                        <p>Paparazzi photos show the Afrobeats king getting cozy with an unidentified woman...</p>
+                                        <div class="article-meta">
+                                            <span>12 hours ago</span>
+                                            <span>31.8K views</span>
+                                        </div>
+                                    </div>
+                                </a>
+                            </article>
+
+                            <article class="article-card">
+                                <a href="article-burna-grammy.html">
+                                    <div class="article-image" style="background: linear-gradient(135deg, #f39c12 0%, #d35400 100%);">
+                                        <span class="category-tag">Music</span>
+                                    </div>
+                                    <div class="article-content">
+                                        <h3>Burna Boy Makes Powerful Statement About Grammy Snub - "They Can't Ignore Africa Forever"</h3>
+                                        <p>The African Giant isn't holding back as he addresses the controversial nominations...</p>
+                                        <div class="article-meta">
+                                            <span>1 day ago</span>
+                                            <span>45.2K views</span>
+                                        </div>
+                                    </div>
+                                </a>
+                            </article>
+                        </div>
+                    </section>
+
+                    <!-- In-Content Ad -->
+                    <div class="ad-container">
+                        <ins class="adsbygoogle"
+                             style="display:block"
+                             data-ad-client="ca-pub-3212022468120924"
+                             data-ad-slot="9057164066"
+                             data-ad-format="auto"
+                             data-full-width-responsive="true"></ins>
+                        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+                    </div>
+
+                    <!-- Celebrity News Section -->
+                    <section class="articles-section" id="celebrities">
+                        <h2 class="section-title">
+                            <span class="title-icon">⭐</span>
+                            Celebrity Gossip
+                        </h2>
+                        
+                        <div class="articles-grid">
+                            <article class="article-card">
+                                <a href="article-regina-daniels.html">
+                                    <div class="article-image" style="background: linear-gradient(135deg, #e91e63 0%, #c2185b 100%);">
+                                        <span class="category-tag">Lifestyle</span>
+                                    </div>
+                                    <div class="article-content">
+                                        <h3>Regina Daniels Shows Off Billionaire Husband's ₦2 Billion Gift - Fans React!</h3>
+                                        <p>The actress flaunts her latest luxury acquisition on social media...</p>
+                                        <div class="article-meta">
+                                            <span>3 hours ago</span>
+                                            <span>18.7K views</span>
+                                        </div>
+                                    </div>
+                                </a>
+                            </article>
+
+                            <article class="article-card">
+                                <a href="article-tunde-ednut.html">
+                                    <div class="article-image" style="background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);">
+                                        <span class="category-tag">Drama</span>
+                                    </div>
+                                    <div class="article-content">
+                                        <h3>Tunde Ednut and Speed Darlington Beef Continues - "I Will Expose Everything!"</h3>
+                                        <p>The ongoing social media war takes a new turn as threats are made...</p>
+                                        <div class="article-meta">
+                                            <span>6 hours ago</span>
+                                            <span>28.3K views</span>
+                                        </div>
+                                    </div>
+                                </a>
+                            </article>
+
+                            <article class="article-card">
+                                <a href="article-mercy-eke.html">
+                                    <div class="article-image" style="background: linear-gradient(135deg, #00bcd4 0%, #0097a7 100%);">
+                                        <span class="category-tag">BBNaija</span>
+                                    </div>
+                                    <div class="article-content">
+                                        <h3>Mercy Eke Claps Back at Body Shamers With Stunning Vacation Photos</h3>
+                                        <p>The BBNaija winner shut down critics with her latest Instagram post...</p>
+                                        <div class="article-meta">
+                                            <span>10 hours ago</span>
+                                            <span>14.2K views</span>
+                                        </div>
+                                    </div>
+                                </a>
+                            </article>
+
+                            <article class="article-card">
+                                <a href="article-asake-concert.html">
+                                    <div class="article-image" style="background: linear-gradient(135deg, #673ab7 0%, #512da8 100%);">
+                                        <span class="category-tag">Music</span>
+                                    </div>
+                                    <div class="article-content">
+                                        <h3>Asake Breaks Record With Sold-Out O2 Arena Show - "Mr Money Made History"</h3>
+                                        <p>The YBNL star becomes the fastest Nigerian artist to sell out the iconic venue...</p>
+                                        <div class="article-meta">
+                                            <span>1 day ago</span>
+                                            <span>52.1K views</span>
+                                        </div>
+                                    </div>
+                                </a>
+                            </article>
+                        </div>
+                    </section>
+                </div>
+
+                <!-- Sidebar -->
+                <aside class="sidebar">
+                    <!-- Sidebar Ad -->
+                    <div class="ad-container sidebar-ad">
+                        <ins class="adsbygoogle"
+                             style="display:block"
+                             data-ad-client="ca-pub-3212022468120924"
+                             data-ad-slot="9057164066"
+                             data-ad-format="auto"
+                             data-full-width-responsive="true"></ins>
+                        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+                    </div>
+
+                    <!-- Trending Section -->
+                    <div class="sidebar-section" id="trending">
+                        <h3 class="sidebar-title">🔥 Trending Now</h3>
+                        <div class="trending-list">
+                            <a href="article-davido-album.html" class="trending-item">
+                                <span class="trending-num">1</span>
+                                <span class="trending-text">Davido's 2024 Album Announcement</span>
+                            </a>
+                            <a href="article-wizkid-london.html" class="trending-item">
+                                <span class="trending-num">2</span>
+                                <span class="trending-text">Wizkid's Mystery Woman Revealed</span>
+                            </a>
+                            <a href="article-bbnaija.html" class="trending-item">
+                                <span class="trending-num">3</span>
+                                <span class="trending-text">BBNaija Star's ₦50M Deal</span>
+                            </a>
+                            <a href="article-burna-grammy.html" class="trending-item">
+                                <span class="trending-num">4</span>
+                                <span class="trending-text">Burna Boy Grammy Statement</span>
+                            </a>
+                            <a href="article-regina-daniels.html" class="trending-item">
+                                <span class="trending-num">5</span>
+                                <span class="trending-text">Regina Daniels' ₦2B Gift</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Newsletter -->
+                    <div class="sidebar-section newsletter-box">
+                        <h3>📧 Get Daily Gist</h3>
+                        <p>Never miss trending news! Get updates straight to your inbox.</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Enter your email" required>
+                            <button type="submit">Subscribe</button>
+                        </form>
+                    </div>
+
+                    <!-- Another Ad -->
+                    <div class="ad-container sidebar-ad">
+                        <ins class="adsbygoogle"
+                             style="display:block"
+                             data-ad-client="ca-pub-3212022468120924"
+                             data-ad-slot="9057164066"
+                             data-ad-format="auto"
+                             data-full-width-responsive="true"></ins>
+                        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer Ad -->
+    <div class="ad-container footer-ad">
+        <div class="container">
+            <ins class="adsbygoogle"
+                 style="display:block"
+                 data-ad-client="ca-pub-3212022468120924"
+                 data-ad-slot="9057164066"
+                 data-ad-format="auto"
+                 data-full-width-responsive="true"></ins>
+            <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="/" class="logo">
+                        <span class="logo-text">Naija<span class="accent">Gist</span></span>
+                    </a>
+                    <p>Your #1 source for Nigerian celebrity news and entertainment gist.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Use</a>
+                    <a href="contact.html">Contact Us</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 NaijaGist. All rights reserved. For entertainment purposes.</p>
+                <p class="disclaimer">NaijaGist is an entertainment news website. Stories are for entertainment and may include rumors and speculation.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleNav() {
+            document.querySelector('.nav').classList.toggle('active');
+        }
+    </script>
+</body>
+</html>
+
